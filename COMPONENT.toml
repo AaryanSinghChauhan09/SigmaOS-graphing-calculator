@@ -8,7 +8,7 @@ description = "Graphing calculator — expression parser/evaluator (~25 fns) + s
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-graphing-calculator"]
 depends_on = []
 
 [maturity]
