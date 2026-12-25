@@ -1,10 +1,10 @@
 [component]
 name = "SigmaOS-graphing-calculator"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS SigmaOS-graphing-calculator component"
+description = "Graphing calculator — expression parser/evaluator (~25 fns) + sparkline/SVG plotting (Qalculate-inspired)"
 upstream = []
 
 [contract]
@@ -12,6 +12,6 @@ provides = ["component"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "12 tests green; CLI e2e verified (eval/plot/sparkline/SVG)"
+next_milestone = "implicit multiplication, user functions, piecewise if(), units DB, REPL, PNG backend"
