@@ -23,3 +23,16 @@ Two modules (`expr`, `plot`) behind one lib; `Expr` AST kept `Clone`/`PartialEq`
 ## 4. Honest limits & scope split
 
 No implicit multiplication, no user-defined functions, no unit handling, no GUI — this is the engine + CLI. Domain singularities render as gaps rather than computed limits. Published calculators (`SigmaOS-calculator`, `SigmaOS-calc`, `SigmaOS-tools-calc`) are arithmetic/desktop and do not plot.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** implicit multiplication, user functions, piecewise if(), units DB, REPL, PNG backend
+- **Test evidence:** 12 tests green; CLI e2e verified (eval/plot/sparkline/SVG)
+- Declared next milestone: implicit multiplication, user functions, piecewise if(), units DB, REPL, PNG backend
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
