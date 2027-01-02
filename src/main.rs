@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-graphing-calculator — CLI front-end.
 //!
 //!   eval  "expr" [--set x=2 ...] [--json]
