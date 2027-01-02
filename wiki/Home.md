@@ -65,7 +65,7 @@ sigmaos_graphing_calculator plot "sqrt(x*x-1)" --from -2 --to 2 --svg out.svg
 
 ## License
 
-GPL-3.0-or-later — see [LICENSE](LICENSE).
+GPL-3.0-or-later — see [LICENSE](../LICENSE).
 
 ## See Also
 
