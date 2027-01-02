@@ -1,6 +1,7 @@
 ## SigmaOS-graphing-calculator
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-graphing-calculator — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-graphing-calculator — Regression Matrix
 - [SIGMAOS-GRAPHING-CALCULATOR_Wiki](SIGMAOS-GRAPHING-CALCULATOR_Wiki.md) — SigmaOS-SigmaOS-graphing-calculator Component Wiki
 
